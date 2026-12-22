@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Company Announcements | HR Connect</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="salary-dashboard.html">HR <span>Connect</span></a>
+    <nav>
+      <a href="salary-dashboard.html">Dashboard</a>
+      <a href="salary-records.html">Salary Records</a>
+      <a href="performance.html">Performance</a>
+      <a class="active" href="announcements.html">Announcements</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="welcome"><div><p class="eyebrow">INTERNAL COMMUNICATION</p><h1>Company Announcements</h1><p>Read the latest updates and notices from the company.</p></div></section>
+    <section class="panel">
+      <div class="panel-heading"><div><h2>Latest Announcements</h2><p>Company news and important reminders.</p></div></div>
+      <div id="announcementList" class="announcement-list"></div>
+    </section>
+    <section class="panel">
+      <div class="panel-heading"><div><h2>Post an Announcement</h2><p>Create a new notice for employees.</p></div></div>
+      <form id="announcementForm" class="form-grid one-column">
+        <label>Announcement title<input id="announcementTitle" type="text" placeholder="Enter announcement title" required></label>
+        <label>Announcement details<textarea id="announcementText" rows="4" placeholder="Write your announcement..." required></textarea></label>
+        <button class="button" type="submit">Publish announcement</button>
+      </form>
+      <p id="announcementMessage" class="form-message" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer>© 2026 HR Connect · Student Project</footer>
+</body>
+</html>

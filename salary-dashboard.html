@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salary Dashboard | HR Connect</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="salary-dashboard.html">HR <span>Connect</span></a>
+    <nav>
+      <a class="active" href="salary-dashboard.html">Dashboard</a>
+      <a href="salary-records.html">Salary Records</a>
+      <a href="performance.html">Performance</a>
+      <a href="announcements.html">Announcements</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="welcome">
+      <div><p class="eyebrow">PAYROLL OVERVIEW</p><h1>Salary Dashboard</h1><p>Welcome to the payroll overview. Here is a quick look at salary information.</p></div>
+      <span class="date-label" id="todayDate"></span>
+    </section>
+    <section class="stats-grid">
+      <article class="stat-card"><p>Total Employees</p><h2 id="employeeCount">4</h2><span>Company staff</span></article>
+      <article class="stat-card"><p>Monthly Payroll</p><h2 id="payrollTotal">Rs. 285,000</h2><span>Estimated total</span></article>
+      <article class="stat-card"><p>Average Salary</p><h2 id="averageSalary">Rs. 71,250</h2><span>Per employee</span></article>
+    </section>
+    <section class="panel">
+      <div class="panel-heading"><div><h2>Recent Salary Summary</h2><p>Sample payroll information</p></div><a class="button" href="salary-records.html">View records</a></div>
+      <div class="table-wrap"><table><thead><tr><th>Employee</th><th>Department</th><th>Monthly Salary</th><th>Status</th></tr></thead>
+      <tbody id="dashboardSalaryRows">
+        <tr><td>Ali Khan</td><td>IT</td><td>Rs. 80,000</td><td><span class="status paid">Paid</span></td></tr>
+        <tr><td>Sara Ahmed</td><td>HR</td><td>Rs. 65,000</td><td><span class="status paid">Paid</span></td></tr>
+        <tr><td>Usman Raza</td><td>Finance</td><td>Rs. 75,000</td><td><span class="status pending">Pending</span></td></tr>
+        <tr><td>Ayesha Noor</td><td>Marketing</td><td>Rs. 65,000</td><td><span class="status paid">Paid</span></td></tr>
+      </tbody></table></div>
+    </section>
+    <p class="note">Note: This project uses sample data stored in your browser. It is not connected to a real payroll system.</p>
+  </main>
+  <footer>© 2026 HR Connect · Student Project</footer>
+</body>
+</html>

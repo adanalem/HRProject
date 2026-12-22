@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Salary Records | HR Connect</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="salary-dashboard.html">HR <span>Connect</span></a>
+    <nav>
+      <a href="salary-dashboard.html">Dashboard</a>
+      <a class="active" href="salary-records.html">Salary Records</a>
+      <a href="performance.html">Performance</a>
+      <a href="announcements.html">Announcements</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="welcome"><div><p class="eyebrow">PAYROLL MANAGEMENT</p><h1>Salary Records</h1><p>View employee salaries and calculate monthly payroll.</p></div></section>
+    <section class="panel">
+      <div class="panel-heading"><div><h2>Employee Salary List</h2><p>Use the search box to find an employee.</p></div><input id="salarySearch" class="search" type="search" placeholder="Search employee..."></div>
+      <div class="table-wrap"><table><thead><tr><th>Name</th><th>Department</th><th>Monthly Salary</th><th>Status</th><th>Action</th></tr></thead><tbody id="salaryRows"></tbody></table></div>
+      <div class="total-bar"><span>Total monthly payroll</span><strong id="recordsTotal">Rs. 0</strong></div>
+    </section>
+    <section class="panel">
+      <div class="panel-heading"><div><h2>Add Salary Record</h2><p>Add a sample employee salary to the list.</p></div></div>
+      <form id="salaryForm" class="form-grid">
+        <label>Employee name<input id="salaryName" type="text" placeholder="e.g. Hamza Ali" required></label>
+        <label>Department<input id="salaryDepartment" type="text" placeholder="e.g. IT" required></label>
+        <label>Monthly salary (Rs.)<input id="salaryAmount" type="number" min="1" placeholder="e.g. 50000" required></label>
+        <label>Payment status<select id="salaryStatus"><option>Paid</option><option>Pending</option></select></label>
+        <button class="button" type="submit">Add salary record</button>
+      </form>
+      <p id="salaryMessage" class="form-message" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer>© 2026 HR Connect · Student Project</footer>
+</body>
+</html>

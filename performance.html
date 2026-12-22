@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Performance | HR Connect</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="salary-dashboard.html">HR <span>Connect</span></a>
+    <nav>
+      <a href="salary-dashboard.html">Dashboard</a>
+      <a href="salary-records.html">Salary Records</a>
+      <a class="active" href="performance.html">Performance</a>
+      <a href="announcements.html">Announcements</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="welcome"><div><p class="eyebrow">EMPLOYEE DEVELOPMENT</p><h1>Employee Performance</h1><p>Review simple performance scores for company employees.</p></div></section>
+    <section class="stats-grid">
+      <article class="stat-card"><p>Employees Reviewed</p><h2 id="reviewedCount">4</h2><span>Sample records</span></article>
+      <article class="stat-card"><p>Average Score</p><h2 id="averageScore">86%</h2><span>Out of 100</span></article>
+      <article class="stat-card"><p>Top Performer</p><h2 id="topPerformer">Sara Ahmed</h2><span>Highest score</span></article>
+    </section>
+    <section class="panel">
+      <div class="panel-heading"><div><h2>Performance Overview</h2><p>Scores are sample values for demonstration.</p></div></div>
+      <div id="performanceList" class="performance-list"></div>
+    </section>
+    <section class="panel">
+      <div class="panel-heading"><div><h2>Add Performance Review</h2><p>Enter an employee name and a score from 0 to 100.</p></div></div>
+      <form id="performanceForm" class="form-grid">
+        <label>Employee name<input id="performanceName" type="text" placeholder="Employee name" required></label>
+        <label>Performance score<input id="performanceScore" type="number" min="0" max="100" placeholder="e.g. 90" required></label>
+        <button class="button" type="submit">Add review</button>
+      </form>
+      <p id="performanceMessage" class="form-message" aria-live="polite"></p>
+    </section>
+  </main>
+  <footer>© 2026 HR Connect · Student Project</footer>
+</body>
+</html>
